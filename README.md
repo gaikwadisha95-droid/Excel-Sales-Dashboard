@@ -1,6 +1,3 @@
-# Excel-Sales-Dashboard
-Interactive Excel Sales Dashboard using Pivot Tables, Charts
-
 # Sales Dashboard in Excel
 
 ## Tools Used
